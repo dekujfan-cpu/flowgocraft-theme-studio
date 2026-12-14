@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=FlowgoCraft Theme Studio
+GenericName=Editor di temi
+Comment=Crea e modifica temi .fclr per FlowgoCraft
+Exec=flowgocraft-theme-studio
+Icon=flowgocraft-theme-studio
+Terminal=false
+Categories=Education;Graphics;
+Keywords=flowgorithm;flowgocraft;theme;fclr;
+StartupWMClass=flowgocraft-theme-studio

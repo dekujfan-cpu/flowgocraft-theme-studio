@@ -1,0 +1,10 @@
+/target
+/dist
+/.toolchains
+**/*.rs.bk
+.DS_Store
+*.dmg
+*.deb
+*.exe
+/.claude/
+/.cursor/

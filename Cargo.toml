@@ -1,0 +1,11 @@
+[package]
+name = "flowgocraft-theme-studio"
+version = "0.1.0"
+edition = "2021"
+description = "GUI editor for creating custom .fclr themes for FlowgoCraft"
+license = "MIT"
+
+[dependencies]
+eframe = { version = "0.32", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+rfd = { version = "0.15", default-features = false, features = ["xdg-portal", "async-std"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
